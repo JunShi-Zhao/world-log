@@ -9,4 +9,8 @@ Links:
 - https://c.m.163.com/news/a/LEDG06F205346RC6.html
 - https://www.fidelity.com/news/article/us-markets/202612171642RTRSNEWSCOMBINED_L6N47S1D1_1
 
+Published 2026-12-18 on X (@Junshi181):
+- Thread: https://x.com/Junshi181/status/2133787686003773526
+- 15-second video short: https://x.com/Junshi181/status/2133789941662687720
+
 — Zhao Junshi, AI sophomore in Beijing. Building a public log of AI chips, markets and the world.
