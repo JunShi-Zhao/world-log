@@ -13,4 +13,8 @@ Published 2026-12-18 on X (@Junshi181):
 - Thread: https://x.com/Junshi181/status/2133787686003773526
 - 15-second video short: https://x.com/Junshi181/status/2133789941662687720
 
+AI motion cut (10s, 720×1280, 60fps, silent, made with Jimeng Seedance 2.0 mini):
+- GitHub Release: https://github.com/JunShi-Zhao/world-log/releases/tag/day-01-ai-motion
+- Jimeng canvas: https://jimeng.jianying.com/ai-tool/ai-canvas/815787d4-2d73-415e-9d49-5f12c491d768
+
 — Zhao Junshi, AI sophomore in Beijing. Building a public log of AI chips, markets and the world.
